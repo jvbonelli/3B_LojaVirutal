@@ -14,6 +14,5 @@
     echo"Bem vindo à : " . $nomeloja;
     ?>
     </p>
-    
 </body>
 </html>
